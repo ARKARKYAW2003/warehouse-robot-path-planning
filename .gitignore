@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+camera/camera.yaml
+planning/runs/
+*.mp4
+.DS_Store
+Thumbs.db

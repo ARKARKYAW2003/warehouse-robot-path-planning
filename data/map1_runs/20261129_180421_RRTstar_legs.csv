@@ -1,0 +1,5 @@
+planner,pallet,leg,plan_ms,expanded,planned_m,driven_m,time_s,mean_track_err_m,max_track_err_m,final_err_m
+RRT*,False,Start->P1,6543.1,1151,2.779,2.85,59.6,0.0194,0.0464,0.049
+RRT*,False,P1->P2,6272.0,1181,1.475,1.428,26.85,0.015,0.0447,0.049
+RRT*,False,P2->P3,5213.9,1104,0.943,0.932,22.4,0.0126,0.0375,0.044
+RRT*,False,P3->Pack,4999.3,1049,1.326,1.341,27.55,0.0154,0.035,0.046

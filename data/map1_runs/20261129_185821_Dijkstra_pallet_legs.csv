@@ -1,0 +1,5 @@
+planner,pallet,leg,plan_ms,expanded,planned_m,driven_m,time_s,mean_track_err_m,max_track_err_m,final_err_m
+Dijkstra,True,Start->P1,127.7,9221,2.777,2.791,37.6,0.0161,0.0398,0.048
+Dijkstra,True,P1->P2,154.0,10893,2.105,2.171,39.75,0.0142,0.038,0.046
+Dijkstra,True,P2->P3,141.9,9795,1.592,1.624,23.65,0.0116,0.0388,0.043
+Dijkstra,True,P3->Pack,111.3,8379,1.335,1.34,24.65,0.0163,0.0442,0.047

@@ -1,0 +1,8 @@
+# Windows side (camera + Bluetooth)
+opencv-contrib-python>=4.7
+numpy
+pyserial
+# Planning, simulation and results
+matplotlib
+openpyxl
+# ROS 2 nodes also need rclpy, geometry_msgs, nav_msgs, std_msgs, tf2_ros (from your ROS 2 install)
